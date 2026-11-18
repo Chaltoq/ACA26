@@ -1,0 +1,11 @@
+email_id,expected_primary_type,expected_due_date
+E001,request,2026-10-26
+E003,commitment,2026-11-02
+E004,completed_action,
+E005,request,2026-11-12
+E006,prediction,2026-11-20
+E009,completed_action,
+E010,request,2026-11-13
+E013,commitment,2026-11-09
+E016,completed_action,
+E020,request,2026-11-19

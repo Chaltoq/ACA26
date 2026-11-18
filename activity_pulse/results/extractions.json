@@ -1,0 +1,725 @@
+{
+  "model_requested": "openai/gpt-5",
+  "results": {
+    "E001": {
+      "email_id": "E001",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 219,
+        "completion_tokens": 1847,
+        "total_tokens": 2066
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Advise whether the ICT equipment TOR should include installation supervision for activity TDFP/CS/CQS-07\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-10-26\",\n      \"evidence_quote\": \"For activity TDFP/CS/CQS-07, please advise whether the ICT equipment TOR should include installation supervision. We would appreciate feedback by October 26.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Advise whether the ICT equipment TOR should include installation supervision for activity TDFP/CS/CQS-07",
+          "proposed_owner": null,
+          "due_date": "2026-10-26",
+          "evidence_quote": "For activity TDFP/CS/CQS-07, please advise whether the ICT equipment TOR should include installation supervision. We would appreciate feedback by October 26.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E002": {
+      "email_id": "E002",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 207,
+        "completion_tokens": 590,
+        "total_tokens": 797
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"distinguish the ICT equipment requirements from the facility infrastructure requirements\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Please distinguish the ICT equipment requirements from the facility infrastructure requirements.\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"submit a revised TOR\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-03\",\n      \"evidence_quote\": \"Kindly submit a revised TOR by November 3.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "distinguish the ICT equipment requirements from the facility infrastructure requirements",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please distinguish the ICT equipment requirements from the facility infrastructure requirements.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "submit a revised TOR",
+          "proposed_owner": null,
+          "due_date": "2026-11-03",
+          "evidence_quote": "Kindly submit a revised TOR by November 3.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E003": {
+      "email_id": "E003",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 203,
+        "completion_tokens": 1224,
+        "total_tokens": 1427
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Incorporated initial technical feedback\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": null,\n      \"evidence_quote\": \"We have incorporated the initial technical feedback\"\n    },\n    {\n      \"type\": \"commitment\",\n      \"action\": \"Circulate the revised TOR\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": \"2026-11-02\",\n      \"evidence_quote\": \"will circulate the revised TOR on November 2.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "Incorporated initial technical feedback",
+          "proposed_owner": "we",
+          "due_date": null,
+          "evidence_quote": "We have incorporated the initial technical feedback",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "commitment",
+          "action": "Circulate the revised TOR",
+          "proposed_owner": "we",
+          "due_date": "2026-11-02",
+          "evidence_quote": "will circulate the revised TOR on November 2.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E004": {
+      "email_id": "E004",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 1547,
+        "total_tokens": 1756
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"attached version 0.4 of the ICT equipment TOR\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Please find attached version 0.4 of the ICT equipment TOR\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"conduct technical review of the attached ICT equipment TOR\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Please find attached version 0.4 of the ICT equipment TOR for technical review.\"\n    },\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"separated the installation supervision requirements\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"We have separated the installation supervision requirements.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "attached version 0.4 of the ICT equipment TOR",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please find attached version 0.4 of the ICT equipment TOR",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "conduct technical review of the attached ICT equipment TOR",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please find attached version 0.4 of the ICT equipment TOR for technical review.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "completed_action",
+          "action": "separated the installation supervision requirements",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "We have separated the installation supervision requirements.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E005": {
+      "email_id": "E005",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 1430,
+        "total_tokens": 1641
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Technical team has additional comments on the data center equipment specifications\",\n      \"proposed_owner\": \"technical team\",\n      \"due_date\": null,\n      \"evidence_quote\": \"The technical team has additional comments on the data center equipment specifications.\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Provide an updated response and revised document\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-12\",\n      \"evidence_quote\": \"Please provide an updated response and revised document by November 12.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "Technical team has additional comments on the data center equipment specifications",
+          "proposed_owner": "technical team",
+          "due_date": null,
+          "evidence_quote": "The technical team has additional comments on the data center equipment specifications.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "Provide an updated response and revised document",
+          "proposed_owner": null,
+          "due_date": "2026-11-12",
+          "evidence_quote": "Please provide an updated response and revised document by November 12.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E006": {
+      "email_id": "E006",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 1742,
+        "total_tokens": 1959
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"prediction\",\n      \"action\": \"complete the TOR revisions\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": \"2026-11-20\",\n      \"evidence_quote\": \"We expect to complete the revisions by November 20.\"\n    },\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"missed the November 12 target\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-12\",\n      \"evidence_quote\": \"The November 12 target was not met.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "prediction",
+          "action": "complete the TOR revisions",
+          "proposed_owner": "we",
+          "due_date": "2026-11-20",
+          "evidence_quote": "We expect to complete the revisions by November 20.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "completed_action",
+          "action": "missed the November 12 target",
+          "proposed_owner": null,
+          "due_date": "2026-11-12",
+          "evidence_quote": "The November 12 target was not met.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E007": {
+      "email_id": "E007",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 1033,
+        "total_tokens": 1244
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Coordinate with the consultant on PIC-CS-QCBS-01\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"please coordinate with the consultant\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Provide the proposed inception workshop agenda\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-10-29\",\n      \"evidence_quote\": \"provide the proposed inception workshop agenda by October 29\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Coordinate with the consultant on PIC-CS-QCBS-01",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "please coordinate with the consultant",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "Provide the proposed inception workshop agenda",
+          "proposed_owner": null,
+          "due_date": "2026-10-29",
+          "evidence_quote": "provide the proposed inception workshop agenda by October 29",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E008": {
+      "email_id": "E008",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 1359,
+        "total_tokens": 1567
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"prediction\",\n      \"action\": \"Hold the National Digital Transformation Strategy inception workshop\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-08\",\n      \"evidence_quote\": \"We plan to hold the National Digital Transformation Strategy inception workshop on November 8.\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Prepare the agenda and list of participants\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Please prepare the agenda and list of participants.\"\n    }\n    ]\n}",
+      "statements": [
+        {
+          "type": "prediction",
+          "action": "Hold the National Digital Transformation Strategy inception workshop",
+          "proposed_owner": null,
+          "due_date": "2026-11-08",
+          "evidence_quote": "We plan to hold the National Digital Transformation Strategy inception workshop on November 8.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "Prepare the agenda and list of participants",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please prepare the agenda and list of participants.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E009": {
+      "email_id": "E009",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 858,
+        "total_tokens": 1066
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Prepared and attached the draft workshop agenda\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"We have prepared and attached the draft workshop agenda, including sessions on governance, interoperability, digital skills, and implementation arrangements.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "Prepared and attached the draft workshop agenda",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "We have prepared and attached the draft workshop agenda, including sessions on governance, interoperability, digital skills, and implementation arrangements.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E010": {
+      "email_id": "E010",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 208,
+        "completion_tokens": 1205,
+        "total_tokens": 1413
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Inception workshop held\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"The inception workshop was held today.\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Incorporate stakeholder comments\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Please incorporate the stakeholder comments\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Submit revised strategy work plan\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-13\",\n      \"evidence_quote\": \"submit the revised strategy work plan by November 13\"\n    }\n    ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "Inception workshop held",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "The inception workshop was held today.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "Incorporate stakeholder comments",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please incorporate the stakeholder comments",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "Submit revised strategy work plan",
+          "proposed_owner": null,
+          "due_date": "2026-11-13",
+          "evidence_quote": "submit the revised strategy work plan by November 13",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E011": {
+      "email_id": "E011",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 210,
+        "completion_tokens": 1797,
+        "total_tokens": 2007
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Incorporate additional stakeholder feedback\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": null,\n      \"evidence_quote\": \"we are incorporating additional stakeholder feedback.\"\n    },\n    {\n      \"type\": \"prediction\",\n      \"action\": \"Submit the work plan\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": \"2026-11-20\",\n      \"evidence_quote\": \"We now anticipate submitting it on November 20.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "Incorporate additional stakeholder feedback",
+          "proposed_owner": "we",
+          "due_date": null,
+          "evidence_quote": "we are incorporating additional stakeholder feedback.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "prediction",
+          "action": "Submit the work plan",
+          "proposed_owner": "we",
+          "due_date": "2026-11-20",
+          "evidence_quote": "We now anticipate submitting it on November 20.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E012": {
+      "email_id": "E012",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-09",
+      "assigned_activity_id": "TDFP/CS/CQS-09",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 215,
+        "completion_tokens": 1175,
+        "total_tokens": 1390
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Provide inception timeline and methodology\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-03\",\n      \"evidence_quote\": \"please provide the inception timeline and methodology by November 3.\"\n    },\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Contract TDFP/CS/CQS-09 has been signed\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Following the signing of the contract for TDFP/CS/CQS-09,\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Provide inception timeline and methodology",
+          "proposed_owner": null,
+          "due_date": "2026-11-03",
+          "evidence_quote": "please provide the inception timeline and methodology by November 3.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "completed_action",
+          "action": "Contract TDFP/CS/CQS-09 has been signed",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Following the signing of the contract for TDFP/CS/CQS-09,",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E013": {
+      "email_id": "E013",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-09",
+      "assigned_activity_id": "TDFP/CS/CQS-09",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 1106,
+        "total_tokens": 1317
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"Preparing the inception methodology, including consultations with relevant financial institutions\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": null,\n      \"evidence_quote\": \"We are preparing the inception methodology, including consultations with relevant financial institutions.\"\n    },\n    {\n      \"type\": \"commitment\",\n      \"action\": \"Provide the timeline\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": \"2026-11-09\",\n      \"evidence_quote\": \"We commit to providing the timeline by November 9.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "Preparing the inception methodology, including consultations with relevant financial institutions",
+          "proposed_owner": "we",
+          "due_date": null,
+          "evidence_quote": "We are preparing the inception methodology, including consultations with relevant financial institutions.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "commitment",
+          "action": "Provide the timeline",
+          "proposed_owner": "we",
+          "due_date": "2026-11-09",
+          "evidence_quote": "We commit to providing the timeline by November 9.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E014": {
+      "email_id": "E014",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-09",
+      "assigned_activity_id": "TDFP/CS/CQS-09",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 1607,
+        "total_tokens": 1818
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Provide an explanation for the delay in delivering the inception timeline\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"Please advise on the delay\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Submit the inception timeline document\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-15\",\n      \"evidence_quote\": \"submit the document no later than November 15.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Provide an explanation for the delay in delivering the inception timeline",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please advise on the delay",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "Submit the inception timeline document",
+          "proposed_owner": null,
+          "due_date": "2026-11-15",
+          "evidence_quote": "submit the document no later than November 15.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E015": {
+      "email_id": "E015",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-EOP-NC-RFQ-01",
+      "assigned_activity_id": "PIC-EOP-NC-RFQ-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 219,
+        "completion_tokens": 765,
+        "total_tokens": 984
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Finalize website functional requirements for PIC-EOP-NC-RFQ-01, covering public information, project documents, and contact information\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-05\",\n      \"evidence_quote\": \"For PIC-EOP-NC-RFQ-01, please finalize the website functional requirements, including public information, project documents, and contact information, by November 5.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Finalize website functional requirements for PIC-EOP-NC-RFQ-01, covering public information, project documents, and contact information",
+          "proposed_owner": null,
+          "due_date": "2026-11-05",
+          "evidence_quote": "For PIC-EOP-NC-RFQ-01, please finalize the website functional requirements, including public information, project documents, and contact information, by November 5.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E016": {
+      "email_id": "E016",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-EOP-NC-RFQ-01",
+      "assigned_activity_id": "PIC-EOP-NC-RFQ-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 1042,
+        "total_tokens": 1251
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"finalized and internally approved functional requirements for the PIC institutional website\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"The functional requirements for the PIC institutional website have been finalized and approved internally.\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"proceed with preparing the RFQ\",\n      \"proposed_owner\": \"procurement team\",\n      \"due_date\": null,\n      \"evidence_quote\": \"The procurement team may proceed with preparing the RFQ.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "finalized and internally approved functional requirements for the PIC institutional website",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "The functional requirements for the PIC institutional website have been finalized and approved internally.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "request",
+          "action": "proceed with preparing the RFQ",
+          "proposed_owner": "procurement team",
+          "due_date": null,
+          "evidence_quote": "The procurement team may proceed with preparing the RFQ.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E017": {
+      "email_id": "E017",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-EOP-NC-RFQ-01",
+      "assigned_activity_id": "PIC-EOP-NC-RFQ-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 212,
+        "completion_tokens": 1299,
+        "total_tokens": 1511
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"finalize the website RFQ package (work underway)\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"The website RFQ package is being finalized.\"\n    },\n    {\n      \"type\": \"prediction\",\n      \"action\": \"issue the request for quotations\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": \"2026-11-22\",\n      \"evidence_quote\": \"We expect to issue the request for quotations by November 22, subject to management clearance.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "finalize the website RFQ package (work underway)",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "The website RFQ package is being finalized.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "prediction",
+          "action": "issue the request for quotations",
+          "proposed_owner": "we",
+          "due_date": "2026-11-22",
+          "evidence_quote": "We expect to issue the request for quotations by November 22, subject to management clearance.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E018": {
+      "email_id": "E018",
+      "match_status": "matched",
+      "suggested_activity_id": "TJ-PIC-EOP-RFQ-03",
+      "assigned_activity_id": "TJ-PIC-EOP-RFQ-03",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 220,
+        "completion_tokens": 1026,
+        "total_tokens": 1246
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment, and provide the list\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-06\",\n      \"evidence_quote\": \"Please prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment. We need the list by November 6.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment, and provide the list",
+          "proposed_owner": null,
+          "due_date": "2026-11-06",
+          "evidence_quote": "Please prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment. We need the list by November 6.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E019": {
+      "email_id": "E019",
+      "match_status": "matched",
+      "suggested_activity_id": "TJ-PIC-EOP-RFQ-03",
+      "assigned_activity_id": "TJ-PIC-EOP-RFQ-03",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 1619,
+        "total_tokens": 1828
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"completed draft specifications for staff laptops, printers, and accessories\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": null,\n      \"evidence_quote\": \"We have completed the draft specifications for staff laptops, printers, and accessories.\"\n    },\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"prepared list and made it ready for management review\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": null,\n      \"evidence_quote\": \"The list is ready for management review before procurement proceeds.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "completed draft specifications for staff laptops, printers, and accessories",
+          "proposed_owner": "we",
+          "due_date": null,
+          "evidence_quote": "We have completed the draft specifications for staff laptops, printers, and accessories.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        },
+        {
+          "type": "completed_action",
+          "action": "prepared list and made it ready for management review",
+          "proposed_owner": "we",
+          "due_date": null,
+          "evidence_quote": "The list is ready for management review before procurement proceeds.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E020": {
+      "email_id": "E020",
+      "match_status": "review",
+      "suggested_activity_id": "TJ-PIC-EOP-RFQ-03",
+      "assigned_activity_id": null,
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 217,
+        "completion_tokens": 995,
+        "total_tokens": 1212
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Confirm whether invitations have been issued for the PIC staff equipment package\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-19\",\n      \"evidence_quote\": \"Please confirm by November 19 whether invitations have been issued for the PIC staff equipment package.\"\n    },\n    {\n      \"type\": \"request\",\n      \"action\": \"Do not confuse the PIC staff equipment package with the separate data center ICT equipment procurement\",\n      \"proposed_owner\": null,\n      \"due_date\": null,\n      \"evidence_quote\": \"This should not be confused with the separate data center ICT equipment procurement.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Confirm whether invitations have been issued for the PIC staff equipment package",
+          "proposed_owner": null,
+          "due_date": "2026-11-19",
+          "evidence_quote": "Please confirm by November 19 whether invitations have been issued for the PIC staff equipment package.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": true
+        },
+        {
+          "type": "request",
+          "action": "Do not confuse the PIC staff equipment package with the separate data center ICT equipment procurement",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "This should not be confused with the separate data center ICT equipment procurement.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": true
+        }
+      ],
+      "error": null
+    }
+  }
+}

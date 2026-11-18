@@ -1,0 +1,21 @@
+{
+  "activity_matching": {
+    "correct": 19,
+    "wrong": 0,
+    "review": 1
+  },
+  "statement_evaluation": {
+    "sample_size": 10,
+    "type_found": 10,
+    "date_found": 10,
+    "type_and_date_paired": 10
+  },
+  "evidence": {
+    "verified": 38,
+    "total": 38
+  },
+  "review_reasons": {
+    "Completed-action classification needs review": 7,
+    "Ambiguous activity match": 1
+  }
+}

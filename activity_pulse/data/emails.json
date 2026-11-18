@@ -1,0 +1,162 @@
+[
+  {
+    "email_id": "E001",
+    "date": "2026-10-19",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Data Center TOR - technical scope",
+    "body": "For activity TDFP/CS/CQS-07, please advise whether the ICT equipment TOR should include installation supervision. We would appreciate feedback by October 26."
+  },
+  {
+    "email_id": "E002",
+    "date": "2026-10-22",
+    "sender": "bank@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Re: Data Center TOR",
+    "body": "Please distinguish the ICT equipment requirements from the facility infrastructure requirements. Kindly submit a revised TOR by November 3."
+  },
+  {
+    "email_id": "E003",
+    "date": "2026-10-27",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Re: Data Center TOR",
+    "body": "We have incorporated the initial technical feedback and will circulate the revised TOR on November 2."
+  },
+  {
+    "email_id": "E004",
+    "date": "2026-11-02",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Revised Data Center TOR",
+    "body": "Please find attached version 0.4 of the ICT equipment TOR for technical review. We have separated the installation supervision requirements."
+  },
+  {
+    "email_id": "E005",
+    "date": "2026-11-05",
+    "sender": "bank@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Comments on ICT equipment TOR",
+    "body": "The technical team has additional comments on the data center equipment specifications. Please provide an updated response and revised document by November 12."
+  },
+  {
+    "email_id": "E006",
+    "date": "2026-11-16",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Data Center TOR status update",
+    "body": "The revised TOR is still being reviewed by our technical specialists. We expect to complete the revisions by November 20. The November 12 target was not met."
+  },
+  {
+    "email_id": "E007",
+    "date": "2026-10-20",
+    "sender": "bank@example.org",
+    "recipient": "pic@example.org",
+    "subject": "National Digital Transformation Strategy - inception",
+    "body": "Regarding PIC-CS-QCBS-01, please coordinate with the consultant and provide the proposed inception workshop agenda by October 29."
+  },
+  {
+    "email_id": "E008",
+    "date": "2026-10-26",
+    "sender": "pic@example.org",
+    "recipient": "consultant@example.org",
+    "subject": "Strategy inception workshop",
+    "body": "We plan to hold the National Digital Transformation Strategy inception workshop on November 8. Please prepare the agenda and list of participants."
+  },
+  {
+    "email_id": "E009",
+    "date": "2026-10-29",
+    "sender": "consultant@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Inception workshop agenda",
+    "body": "We have prepared and attached the draft workshop agenda, including sessions on governance, interoperability, digital skills, and implementation arrangements."
+  },
+  {
+    "email_id": "E010",
+    "date": "2026-11-08",
+    "sender": "pic@example.org",
+    "recipient": "consultant@example.org",
+    "subject": "Strategy workshop follow-up",
+    "body": "The inception workshop was held today. Please incorporate the stakeholder comments and submit the revised strategy work plan by November 13."
+  },
+  {
+    "email_id": "E011",
+    "date": "2026-11-16",
+    "sender": "consultant@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Revised strategy work plan",
+    "body": "The work plan is taking longer than expected because we are incorporating additional stakeholder feedback. We now anticipate submitting it on November 20."
+  },
+  {
+    "email_id": "E012",
+    "date": "2026-10-27",
+    "sender": "pic@example.org",
+    "recipient": "consultant@example.org",
+    "subject": "Banking ID feasibility study - inception",
+    "body": "Following the signing of the contract for TDFP/CS/CQS-09, please provide the inception timeline and methodology by November 3."
+  },
+  {
+    "email_id": "E013",
+    "date": "2026-11-02",
+    "sender": "consultant@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Re: Banking ID feasibility study",
+    "body": "We are preparing the inception methodology, including consultations with relevant financial institutions. We commit to providing the timeline by November 9."
+  },
+  {
+    "email_id": "E014",
+    "date": "2026-11-11",
+    "sender": "pic@example.org",
+    "recipient": "consultant@example.org",
+    "subject": "Outstanding Banking ID inception timeline",
+    "body": "We have not yet received the promised inception timeline. Please advise on the delay and submit the document no later than November 15."
+  },
+  {
+    "email_id": "E015",
+    "date": "2026-10-29",
+    "sender": "pic@example.org",
+    "recipient": "it@example.org",
+    "subject": "PIC institutional website requirements",
+    "body": "For PIC-EOP-NC-RFQ-01, please finalize the website functional requirements, including public information, project documents, and contact information, by November 5."
+  },
+  {
+    "email_id": "E016",
+    "date": "2026-11-05",
+    "sender": "it@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Website requirements completed",
+    "body": "The functional requirements for the PIC institutional website have been finalized and approved internally. The procurement team may proceed with preparing the RFQ."
+  },
+  {
+    "email_id": "E017",
+    "date": "2026-11-15",
+    "sender": "procurement@example.org",
+    "recipient": "pic@example.org",
+    "subject": "PIC website RFQ preparation",
+    "body": "The website RFQ package is being finalized. We expect to issue the request for quotations by November 22, subject to management clearance."
+  },
+  {
+    "email_id": "E018",
+    "date": "2026-10-30",
+    "sender": "pic@example.org",
+    "recipient": "procurement@example.org",
+    "subject": "Equipment for PIC staff",
+    "body": "Please prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment. We need the list by November 6."
+  },
+  {
+    "email_id": "E019",
+    "date": "2026-11-06",
+    "sender": "procurement@example.org",
+    "recipient": "pic@example.org",
+    "subject": "PIC equipment specifications",
+    "body": "We have completed the draft specifications for staff laptops, printers, and accessories. The list is ready for management review before procurement proceeds."
+  },
+  {
+    "email_id": "E020",
+    "date": "2026-11-15",
+    "sender": "bank@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Clarification on equipment procurement",
+    "body": "Please confirm by November 19 whether invitations have been issued for the PIC staff equipment package. This should not be confused with the separate data center ICT equipment procurement."
+  }
+]

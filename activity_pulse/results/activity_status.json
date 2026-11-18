@@ -1,0 +1,356 @@
+{
+  "as_of": "2026-11-17",
+  "data_note": "Public procurement plan snapshot; all correspondence is synthetic and does not describe actual project events.",
+  "activities": [
+    {
+      "activity_id": "TDFP/CS/CQS-07",
+      "description": "Development of TOR for Smart City Data Center ICT equipment and installation supervision",
+      "step_status": "Under Implementation",
+      "as_of": "2026-11-17",
+      "latest_correspondence": {
+        "email_id": "E006",
+        "date": "2026-11-16",
+        "subject": "Data Center TOR status update",
+        "statements": [
+          {
+            "email_id": "E006",
+            "email_date": "2026-11-16",
+            "type": "prediction",
+            "action": "complete the TOR revisions",
+            "proposed_owner": "we",
+            "due_date": "2026-11-20",
+            "evidence_quote": "We expect to complete the revisions by November 20."
+          }
+        ]
+      },
+      "action_candidates": [
+        {
+          "email_id": "E005",
+          "email_date": "2026-11-05",
+          "type": "request",
+          "action": "Provide an updated response and revised document",
+          "proposed_owner": null,
+          "due_date": "2026-11-12",
+          "evidence_quote": "Please provide an updated response and revised document by November 12."
+        },
+        {
+          "email_id": "E004",
+          "email_date": "2026-11-02",
+          "type": "request",
+          "action": "conduct technical review of the attached ICT equipment TOR",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please find attached version 0.4 of the ICT equipment TOR for technical review."
+        },
+        {
+          "email_id": "E003",
+          "email_date": "2026-10-27",
+          "type": "commitment",
+          "action": "Circulate the revised TOR",
+          "proposed_owner": "we",
+          "due_date": "2026-11-02",
+          "evidence_quote": "will circulate the revised TOR on November 2."
+        }
+      ],
+      "latest_forecast": {
+        "email_id": "E006",
+        "email_date": "2026-11-16",
+        "type": "prediction",
+        "action": "complete the TOR revisions",
+        "proposed_owner": "we",
+        "due_date": "2026-11-20",
+        "evidence_quote": "We expect to complete the revisions by November 20."
+      },
+      "latest_completed_action": {
+        "email_id": "E004",
+        "email_date": "2026-11-02",
+        "type": "completed_action",
+        "action": "attached version 0.4 of the ICT equipment TOR",
+        "proposed_owner": null,
+        "due_date": null,
+        "evidence_quote": "Please find attached version 0.4 of the ICT equipment TOR"
+      },
+      "emails_processed": 6
+    },
+    {
+      "activity_id": "PIC-CS-QCBS-01",
+      "description": "Development of National Digital Transformation Strategy 2025-2030",
+      "step_status": "Under Implementation",
+      "as_of": "2026-11-17",
+      "latest_correspondence": {
+        "email_id": "E011",
+        "date": "2026-11-16",
+        "subject": "Revised strategy work plan",
+        "statements": [
+          {
+            "email_id": "E011",
+            "email_date": "2026-11-16",
+            "type": "prediction",
+            "action": "Submit the work plan",
+            "proposed_owner": "we",
+            "due_date": "2026-11-20",
+            "evidence_quote": "We now anticipate submitting it on November 20."
+          }
+        ]
+      },
+      "action_candidates": [
+        {
+          "email_id": "E010",
+          "email_date": "2026-11-08",
+          "type": "request",
+          "action": "Incorporate stakeholder comments",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please incorporate the stakeholder comments"
+        },
+        {
+          "email_id": "E010",
+          "email_date": "2026-11-08",
+          "type": "request",
+          "action": "Submit revised strategy work plan",
+          "proposed_owner": null,
+          "due_date": "2026-11-13",
+          "evidence_quote": "submit the revised strategy work plan by November 13"
+        },
+        {
+          "email_id": "E008",
+          "email_date": "2026-10-26",
+          "type": "request",
+          "action": "Prepare the agenda and list of participants",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please prepare the agenda and list of participants."
+        }
+      ],
+      "latest_forecast": {
+        "email_id": "E011",
+        "email_date": "2026-11-16",
+        "type": "prediction",
+        "action": "Submit the work plan",
+        "proposed_owner": "we",
+        "due_date": "2026-11-20",
+        "evidence_quote": "We now anticipate submitting it on November 20."
+      },
+      "latest_completed_action": {
+        "email_id": "E010",
+        "email_date": "2026-11-08",
+        "type": "completed_action",
+        "action": "Inception workshop held",
+        "proposed_owner": null,
+        "due_date": null,
+        "evidence_quote": "The inception workshop was held today."
+      },
+      "emails_processed": 5
+    },
+    {
+      "activity_id": "TDFP/CS/CQS-09",
+      "description": "Feasibility Study to Develop Banking ID in Tajikistan",
+      "step_status": "Signed",
+      "as_of": "2026-11-17",
+      "latest_correspondence": {
+        "email_id": "E014",
+        "date": "2026-11-11",
+        "subject": "Outstanding Banking ID inception timeline",
+        "statements": [
+          {
+            "email_id": "E014",
+            "email_date": "2026-11-11",
+            "type": "request",
+            "action": "Provide an explanation for the delay in delivering the inception timeline",
+            "proposed_owner": null,
+            "due_date": null,
+            "evidence_quote": "Please advise on the delay"
+          },
+          {
+            "email_id": "E014",
+            "email_date": "2026-11-11",
+            "type": "request",
+            "action": "Submit the inception timeline document",
+            "proposed_owner": null,
+            "due_date": "2026-11-15",
+            "evidence_quote": "submit the document no later than November 15."
+          }
+        ]
+      },
+      "action_candidates": [
+        {
+          "email_id": "E014",
+          "email_date": "2026-11-11",
+          "type": "request",
+          "action": "Provide an explanation for the delay in delivering the inception timeline",
+          "proposed_owner": null,
+          "due_date": null,
+          "evidence_quote": "Please advise on the delay"
+        },
+        {
+          "email_id": "E014",
+          "email_date": "2026-11-11",
+          "type": "request",
+          "action": "Submit the inception timeline document",
+          "proposed_owner": null,
+          "due_date": "2026-11-15",
+          "evidence_quote": "submit the document no later than November 15."
+        },
+        {
+          "email_id": "E013",
+          "email_date": "2026-11-02",
+          "type": "commitment",
+          "action": "Provide the timeline",
+          "proposed_owner": "we",
+          "due_date": "2026-11-09",
+          "evidence_quote": "We commit to providing the timeline by November 9."
+        }
+      ],
+      "latest_forecast": null,
+      "latest_completed_action": null,
+      "emails_processed": 3
+    },
+    {
+      "activity_id": "PIC-EOP-NC-RFQ-01",
+      "description": "Development of the Institution's Website",
+      "step_status": "Pending Implementation",
+      "as_of": "2026-11-17",
+      "latest_correspondence": {
+        "email_id": "E017",
+        "date": "2026-11-15",
+        "subject": "PIC website RFQ preparation",
+        "statements": [
+          {
+            "email_id": "E017",
+            "email_date": "2026-11-15",
+            "type": "prediction",
+            "action": "issue the request for quotations",
+            "proposed_owner": "we",
+            "due_date": "2026-11-22",
+            "evidence_quote": "We expect to issue the request for quotations by November 22, subject to management clearance."
+          }
+        ]
+      },
+      "action_candidates": [
+        {
+          "email_id": "E016",
+          "email_date": "2026-11-05",
+          "type": "request",
+          "action": "proceed with preparing the RFQ",
+          "proposed_owner": "procurement team",
+          "due_date": null,
+          "evidence_quote": "The procurement team may proceed with preparing the RFQ."
+        },
+        {
+          "email_id": "E015",
+          "email_date": "2026-10-29",
+          "type": "request",
+          "action": "Finalize website functional requirements for PIC-EOP-NC-RFQ-01, covering public information, project documents, and contact information",
+          "proposed_owner": null,
+          "due_date": "2026-11-05",
+          "evidence_quote": "For PIC-EOP-NC-RFQ-01, please finalize the website functional requirements, including public information, project documents, and contact information, by November 5."
+        }
+      ],
+      "latest_forecast": {
+        "email_id": "E017",
+        "email_date": "2026-11-15",
+        "type": "prediction",
+        "action": "issue the request for quotations",
+        "proposed_owner": "we",
+        "due_date": "2026-11-22",
+        "evidence_quote": "We expect to issue the request for quotations by November 22, subject to management clearance."
+      },
+      "latest_completed_action": {
+        "email_id": "E016",
+        "email_date": "2026-11-05",
+        "type": "completed_action",
+        "action": "finalized and internally approved functional requirements for the PIC institutional website",
+        "proposed_owner": null,
+        "due_date": null,
+        "evidence_quote": "The functional requirements for the PIC institutional website have been finalized and approved internally."
+      },
+      "emails_processed": 3
+    },
+    {
+      "activity_id": "TJ-PIC-EOP-RFQ-03",
+      "description": "Procurement of equipment for PIC staff",
+      "step_status": "Pending Implementation",
+      "as_of": "2026-11-17",
+      "latest_correspondence": {
+        "email_id": "E019",
+        "date": "2026-11-06",
+        "subject": "PIC equipment specifications",
+        "statements": [
+          {
+            "email_id": "E019",
+            "email_date": "2026-11-06",
+            "type": "completed_action",
+            "action": "completed draft specifications for staff laptops, printers, and accessories",
+            "proposed_owner": "we",
+            "due_date": null,
+            "evidence_quote": "We have completed the draft specifications for staff laptops, printers, and accessories."
+          }
+        ]
+      },
+      "action_candidates": [
+        {
+          "email_id": "E018",
+          "email_date": "2026-10-30",
+          "type": "request",
+          "action": "Prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment, and provide the list",
+          "proposed_owner": null,
+          "due_date": "2026-11-06",
+          "evidence_quote": "Please prepare technical specifications for activity TJ-PIC-EOP-RFQ-03, including laptops, printers, and other office equipment. We need the list by November 6."
+        }
+      ],
+      "latest_forecast": null,
+      "latest_completed_action": {
+        "email_id": "E019",
+        "email_date": "2026-11-06",
+        "type": "completed_action",
+        "action": "completed draft specifications for staff laptops, printers, and accessories",
+        "proposed_owner": "we",
+        "due_date": null,
+        "evidence_quote": "We have completed the draft specifications for staff laptops, printers, and accessories."
+      },
+      "emails_processed": 2
+    }
+  ],
+  "review_queue": [
+    {
+      "email_id": "E005",
+      "reason": "Completed-action classification needs review",
+      "action": "Technical team has additional comments on the data center equipment specifications"
+    },
+    {
+      "email_id": "E006",
+      "reason": "Completed-action classification needs review",
+      "action": "missed the November 12 target"
+    },
+    {
+      "email_id": "E011",
+      "reason": "Completed-action classification needs review",
+      "action": "Incorporate additional stakeholder feedback"
+    },
+    {
+      "email_id": "E012",
+      "reason": "Completed-action classification needs review",
+      "action": "Contract TDFP/CS/CQS-09 has been signed"
+    },
+    {
+      "email_id": "E013",
+      "reason": "Completed-action classification needs review",
+      "action": "Preparing the inception methodology, including consultations with relevant financial institutions"
+    },
+    {
+      "email_id": "E017",
+      "reason": "Completed-action classification needs review",
+      "action": "finalize the website RFQ package (work underway)"
+    },
+    {
+      "email_id": "E019",
+      "reason": "Completed-action classification needs review",
+      "action": "prepared list and made it ready for management review"
+    },
+    {
+      "email_id": "E020",
+      "reason": "Ambiguous activity match",
+      "suggestion": "TJ-PIC-EOP-RFQ-03"
+    }
+  ]
+}
