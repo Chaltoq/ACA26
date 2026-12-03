@@ -386,3 +386,15 @@ The final prototype moves beyond automated email processing by providing a conso
 The project demonstrates the potential of AI-assisted monitoring while making uncertainty, errors, and human verification visible.
 
 Activity Pulse is a research proof of concept, not a production-ready operational system.
+
+## 9. AI Assistance and Acknowledgments
+
+ChatGPT was used as a development assistant for architecture
+discussions, code generation, debugging, synthetic test-data
+preparation, evaluation design, and documentation.
+
+The implementation was executed, tested, and iteratively
+reviewed by the project author.
+
+GPT-5, accessed through MIT's Parley API, was used as the
+application's statement extraction engine.
