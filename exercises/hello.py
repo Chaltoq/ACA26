@@ -1,1 +1,0 @@
-print("ACA26 environment is working")
