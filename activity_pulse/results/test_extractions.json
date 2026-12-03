@@ -1,0 +1,120 @@
+{
+  "results": {
+    "E021": {
+      "email_id": "E021",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-07",
+      "assigned_activity_id": "TDFP/CS/CQS-07",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 677,
+        "total_tokens": 882
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"request\",\n      \"action\": \"Submit the updated technical specifications for TDFP/CS/CQS-07\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-11-27\",\n      \"evidence_quote\": \"Regarding TDFP/CS/CQS-07, please submit the updated technical specifications by November 27.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "request",
+          "action": "Submit the updated technical specifications for TDFP/CS/CQS-07",
+          "proposed_owner": null,
+          "due_date": "2026-11-27",
+          "evidence_quote": "Regarding TDFP/CS/CQS-07, please submit the updated technical specifications by November 27.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E022": {
+      "email_id": "E022",
+      "match_status": "matched",
+      "suggested_activity_id": "TDFP/CS/CQS-09",
+      "assigned_activity_id": "TDFP/CS/CQS-09",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 405,
+        "total_tokens": 602
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"completed_action\",\n      \"action\": \"completed consultations with participating commercial banks\",\n      \"proposed_owner\": \"Banking ID feasibility study team\",\n      \"due_date\": null,\n      \"evidence_quote\": \"The Banking ID feasibility study team has completed consultations with participating commercial banks.\"\n    }\n    ]\n}",
+      "statements": [
+        {
+          "type": "completed_action",
+          "action": "completed consultations with participating commercial banks",
+          "proposed_owner": "Banking ID feasibility study team",
+          "due_date": null,
+          "evidence_quote": "The Banking ID feasibility study team has completed consultations with participating commercial banks.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E025": {
+      "email_id": "E025",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 1048,
+        "total_tokens": 1248
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"commitment\",\n      \"action\": \"Submit the revised strategy work plan\",\n      \"proposed_owner\": \"we\",\n      \"due_date\": \"2026-12-04\",\n      \"evidence_quote\": \"We confirm that the revised strategy work plan will be submitted by December 4.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "commitment",
+          "action": "Submit the revised strategy work plan",
+          "proposed_owner": "we",
+          "due_date": "2026-12-04",
+          "evidence_quote": "We confirm that the revised strategy work plan will be submitted by December 4.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    },
+    "E026": {
+      "email_id": "E026",
+      "match_status": "matched",
+      "suggested_activity_id": "PIC-CS-QCBS-01",
+      "assigned_activity_id": "PIC-CS-QCBS-01",
+      "model": "gpt-5",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 1892,
+        "total_tokens": 2108
+      },
+      "raw_response": "{\n  \"statements\": [\n    {\n      \"type\": \"prediction\",\n      \"action\": \"Revised strategy work plan due on December 9 instead of December 4\",\n      \"proposed_owner\": null,\n      \"due_date\": \"2026-12-09\",\n      \"evidence_quote\": \"Our records indicate that the revised strategy work plan is due December 9, rather than December 4.\"\n    }\n  ]\n}",
+      "statements": [
+        {
+          "type": "prediction",
+          "action": "Revised strategy work plan due on December 9 instead of December 4",
+          "proposed_owner": null,
+          "due_date": "2026-12-09",
+          "evidence_quote": "Our records indicate that the revised strategy work plan is due December 9, rather than December 4.",
+          "evidence_verified": true,
+          "schema_valid": true,
+          "needs_review": false
+        }
+      ],
+      "error": null
+    }
+  },
+  "summary": {
+    "attempted": 4,
+    "successful": 4,
+    "statements": 4,
+    "verified_quotes": 4,
+    "total_tokens": 4840,
+    "usage_reported_for": 4
+  }
+}

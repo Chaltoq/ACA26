@@ -1,0 +1,9 @@
+email_id,expected_activity_id,expected_status,scenario
+E021,TDFP/CS/CQS-07,matched,explicit_reference
+E022,TDFP/CS/CQS-09,matched,contextual_reference
+E023,PIC-EOP-NC-RFQ-01,matched,unfamiliar_terminology
+E024,,review,ambiguous_reference
+E025,PIC-CS-QCBS-01,matched,commitment
+E026,PIC-CS-QCBS-01,matched,conflicting_deadline
+E027,,review,unrelated_administration
+E028,,review,unrelated_procurement

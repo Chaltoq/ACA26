@@ -1,0 +1,66 @@
+[
+  {
+    "email_id": "E021",
+    "date": "2026-11-23",
+    "sender": "bank@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Technical review update",
+    "body": "Regarding TDFP/CS/CQS-07, please submit the updated technical specifications by November 27."
+  },
+  {
+    "email_id": "E022",
+    "date": "2026-11-23",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Financial sector consultations",
+    "body": "The Banking ID feasibility study team has completed consultations with participating commercial banks."
+  },
+  {
+    "email_id": "E023",
+    "date": "2026-11-24",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Public information platform",
+    "body": "The contractor will deliver the first prototype of the institution's public-facing online portal by December 4."
+  },
+  {
+    "email_id": "E024",
+    "date": "2026-11-24",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Equipment requirements",
+    "body": "Please confirm whether the data center and staff laptops should be included in the same equipment procurement package."
+  },
+  {
+    "email_id": "E025",
+    "date": "2026-11-25",
+    "sender": "consultant@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Digital transformation strategy delivery",
+    "body": "We confirm that the revised strategy work plan will be submitted by December 4."
+  },
+  {
+    "email_id": "E026",
+    "date": "2026-11-26",
+    "sender": "pic@example.org",
+    "recipient": "bank@example.org",
+    "subject": "Re: Digital transformation strategy delivery",
+    "body": "Our records indicate that the revised strategy work plan is due December 9, rather than December 4. The correct deadline has not yet been confirmed."
+  },
+  {
+    "email_id": "E027",
+    "date": "2026-11-26",
+    "sender": "admin@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Holiday office hours",
+    "body": "Please note that the office will close at noon on Friday. Normal working hours will resume on Monday."
+  },
+  {
+    "email_id": "E028",
+    "date": "2026-11-27",
+    "sender": "procurement@example.org",
+    "recipient": "pic@example.org",
+    "subject": "Vehicle procurement",
+    "body": "Please review the quotations received for the purchase of two project vehicles and confirm the evaluation committee membership."
+  }
+]

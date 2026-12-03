@@ -1,16 +1,13 @@
-
-# Activity Pulse local secrets and Python environment
+# Local secrets
 .env
 .env.*
 !.env.example
+
+# Python environment and cache
 __pycache__/
 *.pyc
 .venv/
 
-# Activity Pulse local secrets and Python environment
-.env
-.env.*
-!.env.example
-__pycache__/
-*.pyc
-.venv/
+# Activity Pulse local human review data
+activity_pulse/results/review_decisions.json
+activity_pulse/results/review_decisions.tmp

@@ -1,0 +1,562 @@
+{
+  "development": {
+    "baseline": {
+      "summary": {
+        "total": 20,
+        "correct_matches": 5,
+        "incorrect_matches": 0,
+        "appropriate_reviews": 0,
+        "missed_matches": 15,
+        "review_required": 15,
+        "decision_accuracy_percent": 25.0
+      },
+      "details": [
+        {
+          "email_id": "E001",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E002",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E003",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E004",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E005",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E006",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E007",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E008",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E009",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E010",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E011",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E012",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-09",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E013",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E014",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E015",
+          "scenario": "development",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-EOP-NC-RFQ-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E016",
+          "scenario": "development",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E017",
+          "scenario": "development",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E018",
+          "scenario": "development",
+          "expected_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "expected_status": "matched",
+          "predicted_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E019",
+          "scenario": "development",
+          "expected_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E020",
+          "scenario": "development",
+          "expected_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        }
+      ]
+    },
+    "activity_pulse": {
+      "summary": {
+        "total": 20,
+        "correct_matches": 19,
+        "incorrect_matches": 0,
+        "appropriate_reviews": 0,
+        "missed_matches": 1,
+        "review_required": 1,
+        "decision_accuracy_percent": 95.0
+      },
+      "details": [
+        {
+          "email_id": "E001",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E002",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E003",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E004",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E005",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E006",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E007",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E008",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E009",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E010",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E011",
+          "scenario": "development",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E012",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-09",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E013",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-09",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E014",
+          "scenario": "development",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-09",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E015",
+          "scenario": "development",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-EOP-NC-RFQ-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E016",
+          "scenario": "development",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-EOP-NC-RFQ-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E017",
+          "scenario": "development",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-EOP-NC-RFQ-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E018",
+          "scenario": "development",
+          "expected_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "expected_status": "matched",
+          "predicted_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E019",
+          "scenario": "development",
+          "expected_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "expected_status": "matched",
+          "predicted_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E020",
+          "scenario": "development",
+          "expected_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "expected_status": "matched",
+          "predicted_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        }
+      ]
+    }
+  },
+  "held_out": {
+    "baseline": {
+      "summary": {
+        "total": 8,
+        "correct_matches": 1,
+        "incorrect_matches": 0,
+        "appropriate_reviews": 3,
+        "missed_matches": 4,
+        "review_required": 7,
+        "decision_accuracy_percent": 50.0
+      },
+      "details": [
+        {
+          "email_id": "E021",
+          "scenario": "explicit_reference",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E022",
+          "scenario": "contextual_reference",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E023",
+          "scenario": "unfamiliar_terminology",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E024",
+          "scenario": "ambiguous_reference",
+          "expected_activity_id": "",
+          "expected_status": "review",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "appropriate_reviews"
+        },
+        {
+          "email_id": "E025",
+          "scenario": "commitment",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E026",
+          "scenario": "conflicting_deadline",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E027",
+          "scenario": "unrelated_administration",
+          "expected_activity_id": "",
+          "expected_status": "review",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "appropriate_reviews"
+        },
+        {
+          "email_id": "E028",
+          "scenario": "unrelated_procurement",
+          "expected_activity_id": "",
+          "expected_status": "review",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "appropriate_reviews"
+        }
+      ]
+    },
+    "activity_pulse": {
+      "summary": {
+        "total": 8,
+        "correct_matches": 4,
+        "incorrect_matches": 0,
+        "appropriate_reviews": 3,
+        "missed_matches": 1,
+        "review_required": 4,
+        "decision_accuracy_percent": 87.5
+      },
+      "details": [
+        {
+          "email_id": "E021",
+          "scenario": "explicit_reference",
+          "expected_activity_id": "TDFP/CS/CQS-07",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-07",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E022",
+          "scenario": "contextual_reference",
+          "expected_activity_id": "TDFP/CS/CQS-09",
+          "expected_status": "matched",
+          "predicted_activity_id": "TDFP/CS/CQS-09",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E023",
+          "scenario": "unfamiliar_terminology",
+          "expected_activity_id": "PIC-EOP-NC-RFQ-01",
+          "expected_status": "matched",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "missed_matches"
+        },
+        {
+          "email_id": "E024",
+          "scenario": "ambiguous_reference",
+          "expected_activity_id": "",
+          "expected_status": "review",
+          "predicted_activity_id": "TJ-PIC-EOP-RFQ-03",
+          "predicted_status": "review",
+          "outcome": "appropriate_reviews"
+        },
+        {
+          "email_id": "E025",
+          "scenario": "commitment",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E026",
+          "scenario": "conflicting_deadline",
+          "expected_activity_id": "PIC-CS-QCBS-01",
+          "expected_status": "matched",
+          "predicted_activity_id": "PIC-CS-QCBS-01",
+          "predicted_status": "matched",
+          "outcome": "correct_matches"
+        },
+        {
+          "email_id": "E027",
+          "scenario": "unrelated_administration",
+          "expected_activity_id": "",
+          "expected_status": "review",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "appropriate_reviews"
+        },
+        {
+          "email_id": "E028",
+          "scenario": "unrelated_procurement",
+          "expected_activity_id": "",
+          "expected_status": "review",
+          "predicted_activity_id": null,
+          "predicted_status": "review",
+          "outcome": "appropriate_reviews"
+        }
+      ]
+    }
+  }
+}
